@@ -7,6 +7,10 @@ Welcome to the tidal_heating wiki!
 1. Source the environment: 
 2. Run the commands after sourcing the environment
 
+`source /soft/intel/compilers_and_libraries_2018.0.128/linux/bin/compilervars.sh -arch intel64 -platform linux` <br />
+`export LD_LIBRARY_PATH=/soft/intel/compilers_and_libraries_2018.0.128/linux/mkl/lib/intel64:$LD_LIBRARY_PATH` <br />
+`export LIGO_DATAFIND_SERVER="ldr.gw.iucaa.in:80"` <br />
+`export PATH=/soft/intel/bin/:$PATH`<br />
 `export LD_LIBRARY_PATH=/soft/condor_mpi/lib:$LD_LIBRARY_PATH` <br /> 
 `export PATH=/soft/condor_mpi/bin:$PATH` <br /> 
 `export MKL_NUM_THREADS="1"` <br /> 
