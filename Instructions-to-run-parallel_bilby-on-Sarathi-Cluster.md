@@ -4,7 +4,18 @@ Welcome to the tidal_heating wiki!
 
 ## Step 1: Environment related
 
+1. Source the environment: 
+2. Run the commands after sourcing the environment
+`export LD_LIBRARY_PATH=/soft/condor_mpi/lib:$LD_LIBRARY_PATH
+export PATH=/soft/condor_mpi/bin:$PATH
+export MKL_NUM_THREADS="1" 
+export MKL_DYNAMIC="FALSE" 
+export OMP_NUM_THREADS=1 
+export MPI_PER_NODE=16`
+
 ## Step 2: Preparation of pickle file
+
+You can create the  
 
 ## Step 3: Condor file for MPI run
 ### a: sub file
