@@ -7,7 +7,7 @@ Welcome to the tidal_heating wiki!
 1. Source the environment: 
 2. Run the commands after sourcing the environment
 
-`export LD_LIBRARY_PATH=/soft/condor_mpi/lib:$LD_LIBRARY_PATH`
+`export LD_LIBRARY_PATH=/soft/condor_mpi/lib:$LD_LIBRARY_PATH`<br /> 
 `export PATH=/soft/condor_mpi/bin:$PATH`
 `export MKL_NUM_THREADS="1"`
 `export MKL_DYNAMIC="FALSE"` 
