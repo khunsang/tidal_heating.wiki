@@ -16,7 +16,7 @@ Welcome to the tidal_heating wiki!
 
 ## Step 2: Preparation of pickle file
 
-You can create the  
+You can create the pickle file by using the executable `parallel_bilby_generation`.  
 
 ## Step 3: Condor file for MPI run
 ### a: sub file
